@@ -1,11 +1,5 @@
-# Throwing Star LAN TAP
-
-A passive tap for monitoring 10/100 Ethernet.
-
-## parts required:
- * qty 4 RJ45 connectors: Amphenol RJHSE-5080 (unshielded) or RJHSE-5380 (shielded)
- * qty 2 220pF through-hole capacitors with .1" lead spacing (e.g. KEMET C315C221K1G5TA)
-
-These design files are licensed under the terms in the file, LICENSE.
-
-For more information: https://greatscottgadgets.com/throwingstar/
+> [!IMPORTANT]
+> **This repository has migrated to Codeberg and is no longer being maintained on GitHub.**
+> 
+> Active development, documentation, pull requests, and issues have moved to:
+> **[https://codeberg.org/gsg/throwing-star-lan-tap](https://codeberg.org/gsg/throwing-star-lan-tap)**
